@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vansh Pundir Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 class="logo">Vansh Pundir </h1>
+
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+        <nav id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+            <a href="VANSH_Pundir_resume.pdf" download class="cv-btn">Download CV</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero fade-in">
+        <div class="hero-text">
+            <h2>Hello, I'm <span>Full Stack Java Developer</span></h2>
+            <p>I develop scalable applications using Java, Spring Boot, React, SQL, and cloud tools.</p>
+            <button onclick="scrollToSection('projects')">View My Work</button>
+        </div>
+        <img src="/vansh image.jpg" class="hero-img" alt="developer">
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills fade-in">
+        <h2>Skills</h2>
+        <div class="skill-grid">
+            <div class="skill-card">Java</div>
+            <div class="skill-card">Spring Boot</div>
+            <div class="skill-card">Hibernate/JPA</div>
+            <div class="skill-card">MySQL / PostgreSQL</div>
+            <div class="skill-card">REST API</div>
+            <div class="skill-card">HTML / CSS / JS</div>
+            <div class="skill-card">React / Angular</div>
+            <div class="skill-card">Docker / Git</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects fade-in">
+        <h2>Projects</h2>
+        <div class="project-grid">
+
+            <div class="project-card slide-up">
+                <h3>Smart Contact Manager</h3>
+                <p>Spring Boot +  MySQL + Java</p>
+                <button>View Code</button>
+            </div>
+
+            <div class="project-card slide-up">
+                <h3>E-Commerce Website Interface</h3>
+                <p>HTML + CSS</p>
+                <button>View Code</button>
+            </div>
+
+            <div class="project-card slide-up">
+                <h3>Task Manager App</h3>
+                <p>REST API + JavaScript frontend.</p>
+                <button>View Code</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <!-- Contact -->
+<section id="contact" class="contact fade-in">
+    <h2>Contact Me</h2>
+    <div class="contact-info">
+        <p><strong>Email:</strong> <a href="mailto:vanshpundir1511@gmail.com.com">vanshpundir1511@gmail.com</a></p>
+        <p><strong>Phone:</strong> +91 8533081104</p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/vansh-pundir-1e2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">Linkdin/vanshpundir</a></p>
+    </div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
